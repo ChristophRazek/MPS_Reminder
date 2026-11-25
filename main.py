@@ -44,14 +44,14 @@ try:
         If you have any questions please feel free to contact me (sandra.pimpel@emea-cosmetics.com).<br><br>
         Thank you and kind regards.<br>
         <br>
-        Sandra Pimpel<br> 
+        Dariia Kraußhar, MSc<br> 
         Quality Manager<br>
-        sandra.pimpel@emea-cosmetics.com <br>
+        dariia.krausshar@emea-cosmetics.com<br>
     
         <br>emea Handelsgesellschaft mbH<br>
         Brucknerstraße 8/5<br>
         A-1040 Wien<br>
-        Tel.:    +43 1 535 10 01 - 268<br>
+        Tel.:    +43 1 535 10 01 - 239<br>
         Fax:    +43 1 535 10 01 - 900<br>
         </font>"""
         #mail.Attachments.Add(rf'S:\EMEA\Kontrollabfragen\MPS\MPS_Reminder_{i}_{today}.xlsx')
