@@ -41,7 +41,7 @@ try:
         
         Please send us Mass Production Samples (MPS) in the list attached as the delivery dates will soon be reached.<br>
         In case there are problems, please inform us as soon as possible.<br>
-        If you have any questions please feel free to contact me (sandra.pimpel@emea-cosmetics.com).<br><br>
+        If you have any questions please feel free to contact me (dariia.krausshar@emea-cosmetics.com).<br><br>
         Thank you and kind regards.<br>
         <br>
         Dariia Kraußhar, MSc<br> 
